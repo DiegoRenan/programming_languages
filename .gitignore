@@ -1,0 +1,38 @@
+# Java
+*.class
+*.jar
+hs_err_pid*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Go (binary from `go build say_my_name.go`)
+/say_my_name/say_my_name
+*.exe
+*.test
+*.out
+
+# Rust
+target/
+**/*.rs.bk
+
+# Native build output
+*.o
+*.so
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Secrets
+.env
+.env.*
