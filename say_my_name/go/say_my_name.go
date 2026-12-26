@@ -10,7 +10,7 @@ func main() {
 	// Declare a variable to hold the user's name
 	var name string
 
-	// Create a new reader to read input from the standard input (stdin)
+	// Create a new buffer io to read input from the os input (stdin)
 	read := bufio.NewReader(os.Stdin)
 	
 	// Read the user's input and store it in the 'name' variable

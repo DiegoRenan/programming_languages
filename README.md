@@ -14,7 +14,7 @@ The idea is simple: solve the same series of exercises in different languages. C
 ## How to use this guide
 
 1. Pick an exercise and read its description.
-2. Write the algorithm in plain language, without thinking about any particular programming language. Save it as `algorithm.txt`.
+2. Write the algorithm in plain language, without thinking about any particular programming language. Save it as `algorithm.md`.
 3. Implement the algorithm in one language.
 4. Repeat in the others, following the same algorithm.
 5. Compare the solutions: types, input and output, error handling, string manipulation.
