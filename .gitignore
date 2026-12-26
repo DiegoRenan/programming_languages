@@ -13,7 +13,7 @@ venv/
 .ipynb_checkpoints/
 
 # Go (binary from `go build say_my_name.go`)
-/say_my_name/say_my_name
+/say_my_name/go/say_my_name
 *.exe
 *.test
 *.out

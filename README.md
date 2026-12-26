@@ -43,10 +43,8 @@ Folder: [`palidrome/`](palidrome/)
 
 | Exercise       | Python | Java | Go | Rust |
 |----------------|:------:|:----:|:--:|:----:|
-| 1. Say My Name |   ✅   |  ✅  | ⚠️ |  ✅  |
+| 1. Say My Name |   ✅   |  ✅  | ✅ |  ✅  |
 | 2. Palindrome  |   ✅   |  ⬜  | ⬜ |  ⬜  |
-
-⚠️ The Go solution currently reads only single-word names.
 
 ## How to run
 
@@ -54,15 +52,15 @@ You need Python 3, the JDK (11 or later), Go and Rust (1.85 or later). Run the c
 
 ```bash
 # Python
-python3 say_my_name/say_my_name.py
-python3 palidrome/palindrome.py
+python3 say_my_name/python/say_my_name.py
+python3 palidrome/python/palindrome.py
 
 # Java
-java say_my_name/SayMyName.java
+java say_my_name/java/SayMyName.java
 
 # Go
-go run say_my_name/say_my_name.go
+go run say_my_name/go/say_my_name.go
 
 # Rust
-cargo run --manifest-path say_my_name/say-my-name/Cargo.toml
+cargo run --manifest-path say_my_name/rust/say-my-name/Cargo.toml
 ```
