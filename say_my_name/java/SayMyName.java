@@ -4,7 +4,7 @@ class SayMyName {
         System.out.println("Please enter your name:");
 
         // Declare a variable to hold the user's name
-        String name = String new();
+        String name = new String()
         
         // Create a new buffer io to read input from the os input (stdin)
         java.util.Scanner scanner = new java.util.Scanner(System.in);

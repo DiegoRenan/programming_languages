@@ -37,14 +37,14 @@ Ask for a word or phrase and tell whether it is a palindrome, ignoring case, spa
 
 **What you practice:** loops, conditionals, indexes and character manipulation.
 
-Folder: [`palidrome/`](palidrome/)
+Folder: [`palindrome/`](palindrome/)
 
 ## Solution progress
 
 | Exercise       | Python | Java | Go | Rust |
 |----------------|:------:|:----:|:--:|:----:|
 | 1. Say My Name |   ✅   |  ✅  | ✅ |  ✅  |
-| 2. Palindrome  |   ✅   |  ⬜  | ⬜ |  ⬜  |
+| 2. Palindrome  |   ✅   |  ✅  | ⬜ |  ⬜  |
 
 ## How to run
 
@@ -53,7 +53,10 @@ You need Python 3, the JDK (11 or later), Go and Rust (1.85 or later). Run the c
 ```bash
 # Python
 python3 say_my_name/python/say_my_name.py
-python3 palidrome/python/palindrome.py
+python3 palindrome/python/palindrome.py
+
+# Java (palindrome)
+javac palindrome/java/Palindrome.java && java palindrome.java.Palindrome
 
 # Java
 java say_my_name/java/SayMyName.java
