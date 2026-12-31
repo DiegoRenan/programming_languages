@@ -40,10 +40,10 @@ func main(){
 	for left < right {
 		//If the character at `left` is not a letter, move `left` one position forward.
 		if !unicode.IsLetter(imsg[left]) {
-			left = left + 1
+			left += 1
 		// Otherwise, if the character at `right` is not a letter, move `right` one position backward.
 		} else if !unicode.IsLetter(imsg[right]) {
-			right = right - 1
+			right -= 1
 		} else {
 			// Otherwise, if the two letters are different, print `The message is not a palindrome` and stop.
 			if msg[left] != msg[right] {
@@ -51,8 +51,8 @@ func main(){
 				return
 			// Otherwise, move `left` forward and `right` backward.
 			} else {
-				left = left + 1
-				right = right - 1
+				left += 1
+				right -= 1
 			}
 		}
 	}
