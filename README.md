@@ -44,7 +44,7 @@ Folder: [`palindrome/`](palindrome/)
 | Exercise       | Python | Java | Go | Rust |
 |----------------|:------:|:----:|:--:|:----:|
 | 1. Say My Name |   ✅   |  ✅  | ✅ |  ✅  |
-| 2. Palindrome  |   ✅   |  ✅  | ⬜ |  ⬜  |
+| 2. Palindrome  |   ✅   |  ✅  | ✅ |  ⬜  |
 
 ## How to run
 
@@ -63,6 +63,7 @@ java say_my_name/java/SayMyName.java
 
 # Go
 go run say_my_name/go/say_my_name.go
+go run palindrome/go/palindrome.go
 
 # Rust
 cargo run --manifest-path say_my_name/rust/say-my-name/Cargo.toml
